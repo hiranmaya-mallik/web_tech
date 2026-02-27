@@ -1,0 +1,14 @@
+.box{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    position: relative;
+    top: 500px;
+}
+.box1{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    /* position: relative; */
+    bottom: 500px;
+}

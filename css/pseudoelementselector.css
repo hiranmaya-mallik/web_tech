@@ -1,0 +1,20 @@
+p::selection{
+    background-color: red;
+    color: aqua;
+}
+
+h1::before{
+    content: "❤️";
+}
+
+h1{
+    font-family: cursive;
+}
+p::first-line{
+    background-color: green;
+    color: white;
+}
+p::first-letter{
+    font-size: 90px;
+    color: black20;
+}

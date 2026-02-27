@@ -1,0 +1,45 @@
+body{
+    background-color: rgb(255, 255, 255);
+    
+    /* height: 10%;
+    width: 20%; */
+
+    /* block level tag more speace and inline level tag less speace. */
+    /* span tag only contain the  thats need speace.*/
+}
+span{
+    font-size: 100px;
+    font-weight: 900;
+    font-family: sans-serif;
+}
+
+#c1{
+    color: blue;
+    text-transform: capitalize;
+    font-size: 130px
+}
+
+#c2{
+    color: red;
+    text-transform: lowercase;
+}
+
+#c3{
+    color: goldenrod;
+    text-transform: lowercase;
+}
+
+#c4{
+    color: blue;
+    text-transform: lowercase;
+}
+
+#c5{
+    color: green;
+    text-transform: lowercase;
+}
+
+#c6{
+    color: red;
+    text-transform: lowercase;
+}

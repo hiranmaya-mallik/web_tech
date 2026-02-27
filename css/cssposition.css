@@ -1,0 +1,38 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.para1{
+    background-color: lawngreen;
+}
+
+.para2{
+    background-color: red;
+}
+
+.para3{
+    background-color: khaki;
+}
+
+span{
+    background-color: green;
+    display: block;
+    position: sticky;
+    top: 0px;
+}
+
+.raja{
+    height: 50px;
+    width: 50px;
+    background-color: turquoise;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    margin: 20px;
+}
